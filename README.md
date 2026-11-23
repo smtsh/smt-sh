@@ -28,16 +28,6 @@ This command generates static content into the `build` directory and can be serv
 
 ## Deployment
 
-Using SSH:
+Production hosting on Vercel is driven by GitHub Actions (Vercel CLI). See [DEPLOYMENT.md](./DEPLOYMENT.md) for required secrets, cutover steps, and workflow behavior.
 
-```bash
-USE_SSH=true npm run deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+The legacy `npm run deploy` command still targets GitHub Pages if you use that flow locally; it is not used for `www.smt.sh`.
