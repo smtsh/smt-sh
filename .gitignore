@@ -1,23 +1,62 @@
-# Dependencies
-/node_modules
-
-# Production
-/build
-
-# Generated files
-.docusaurus
-.cache-loader
-
-# Misc
+# --- OS generated files ---
 .DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
 
+# --- Editor / IDE ---
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# --- Logs and temporary files ---
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.tmp
+*.tmp
+.temp/
+tmp/
 
-# Vercel CLI (vercel pull / link)
+# --- Secrets and local environment ---
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# --- Local keys and certificates ---
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt.local
+*.key.local
+
+# --- Dependencies ---
+/node_modules
+
+# --- Production / site output ---
+/build
+
+# --- Docusaurus generated files ---
+.docusaurus
+.cache-loader
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Vercel CLI (vercel pull / link) ---
 .vercel
